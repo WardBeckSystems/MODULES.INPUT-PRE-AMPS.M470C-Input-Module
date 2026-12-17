@@ -18,6 +18,8 @@ Ward-Beck Systems M470C, 1977|10. Wiki page: [M470C on WBSps.ca](https://wardbec
 
 **For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1977 - M470C - P002 - 1-1.jpg](MANUALS/1977%20-%20M470C%20-%20P002%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
